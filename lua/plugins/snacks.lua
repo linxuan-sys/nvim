@@ -140,6 +140,7 @@ return {
   },
   -- 设置 Dashboard 自定义颜色
   config = function(_, opts)
+    vim.env.SNACKS_KITTY = "1" -- 让 snacks 认出 kitty，图片内嵌显示
     -- 先初始化 snacks
     require("snacks").setup(opts)
 
